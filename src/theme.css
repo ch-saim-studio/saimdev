@@ -1,0 +1,24 @@
+/* One accent, used only for small details. Headings and body text stay black. */
+:root{--accent:#A63D2A}
+::selection{background:var(--accent);color:#F5F2EB}
+:root :focus-visible{outline-color:var(--accent)}
+.dot{font-style:normal;color:var(--accent)}
+:root .tag span{background:var(--accent);height:2px}
+:root .intro hr{border-color:var(--accent)}
+:root .bar i{background:var(--accent)}
+:root .bar{height:2px}
+:root .about-label,:root .work-label,:root .work-info small{color:var(--accent)}
+.work-label{margin-bottom:18px;font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase}
+:root .about-rule{background:var(--accent);height:2px}
+:root .work-index button[aria-pressed=true]{text-decoration-color:var(--accent);text-decoration-thickness:2px}
+:root .work-index button[aria-pressed=true] small,:root .work-index em{color:var(--accent)}
+:root .status{background:var(--accent)}
+.loader p b{font-weight:400;color:#C4513A}
+:root .bar{width:min(320px,60vw)}
+:root .mono,:root .nav-brand b,:root .about dt,:root .work-index small{color:var(--accent)}
+:root .work-card a{background:var(--accent)}
+:root .work-card a:hover{background:#0a0a0a}
+:root .about-number{color:#A63D2A17}
+:root .about h3{color:var(--accent)}
+:root .work-card a.more,:root .work-card a.more:hover{background:none;color:var(--accent)}
+:root .work-card a.more:hover{text-decoration:underline}

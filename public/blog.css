@@ -1,0 +1,18 @@
+@font-face{font-family:'DM Serif Display';src:url(/fonts/serif.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Figtree;src:url(/fonts/sans.woff2) format('woff2');font-display:swap}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#F5F0E6;color:#171717;font-family:Figtree,system-ui,sans-serif}
+a{color:inherit}h1,h2,.brand,.related a{font-family:'DM Serif Display',Georgia,serif;font-weight:400}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;padding:20px 6vw;border-bottom:1px solid #1717171f}
+.brand{display:flex;align-items:center;gap:10px;font-size:20px;text-decoration:none}
+.top nav{display:flex;flex-wrap:wrap;gap:20px;font-size:14px}.top nav a{text-decoration:none;padding:4px 0}.top nav a:hover,.top [aria-current]{color:#8F211B;box-shadow:0 2px #8F211B}
+main{width:min(720px,100% - 40px);margin:0 auto;padding:72px 0 96px}
+.kicker,.toc h2,.related small{font:600 12px Figtree,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#8F211B}
+h1{font-size:clamp(36px,6vw,62px);line-height:1.08;margin:16px 0 22px}
+.meta{font-size:14px;color:#6f6a62;padding-bottom:28px;border-bottom:1px solid #171717}
+.intro{font-size:22px;line-height:1.65}
+p{font-size:18px;line-height:1.8}
+.toc{margin:40px 0;padding:8px 0 8px 24px;border-left:2px solid #8F211B}.toc h2{margin:0 0 10px}.toc ol{margin:0;padding-left:20px;line-height:2}.toc a{text-decoration:none}.toc a:hover{color:#8F211B}
+section{scroll-margin-top:24px}section h2,.related h2{font-size:30px;margin:48px 0 8px}
+.author{display:flex;gap:16px;align-items:center;margin-top:56px;padding:24px 0;border-block:1px solid #1717171f}.author span{display:block;color:#6f6a62;font-size:14px}
+.related a{display:block;font-size:23px;text-decoration:none;padding:20px 0;border-bottom:1px solid #1717171f;transition:color .25s,padding .25s}.related a:hover{color:#8F211B;padding-left:8px}.related small{display:block;margin-bottom:6px}
+.related a span{display:block;font:15px/1.6 Figtree,sans-serif;color:#6f6a62;margin-top:6px}.shot{width:100%;height:auto;border-radius:14px;margin:24px 0}.pill{display:inline-block;padding:14px 24px;border-radius:99px;background:#8F211B;color:#F5F0E6;text-decoration:none;font-size:14px;font-weight:600}main>h2,article>h2{font-size:30px;margin:40px 0 8px}li{line-height:1.8}

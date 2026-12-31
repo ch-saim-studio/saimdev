@@ -1,0 +1,23 @@
+.skills{--red:#8F211B;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:8vw;align-items:start;padding:clamp(96px,15vh,160px) 7vw;border-top:1px solid #0a0a0a1f}
+.sk-intro{position:sticky;top:120px}
+.sk-label,.sk-group h3{font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--red)}
+.skills h2{font:400 clamp(36px,4.4vw,64px)/1.05 'DM Serif Display',serif;text-transform:uppercase;margin:24px 0 18px}
+.sk-sub{font-size:clamp(16px,1.3vw,19px);line-height:1.7;color:#4a4742;max-width:20em}
+.sk-group+.sk-group{margin-top:72px}
+.sk-group h3{padding-bottom:16px;border-bottom:1px solid #0a0a0a}
+.skills ul{list-style:none}
+.skills li{position:relative;display:grid;grid-template-columns:36px 1fr auto;align-items:center;gap:18px;padding:26px 0;border-bottom:1px solid #0a0a0a1f}
+.skills li::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.skills li:hover::after{transform:scaleX(1)}
+.skills small{font-size:11px;font-weight:600;color:#77726b;transition:color .3s}
+.skills h4{font:400 clamp(21px,1.9vw,28px)/1.2 'DM Serif Display',serif;transition:translate .4s cubic-bezier(.2,.7,.2,1)}
+.skills li p{margin-top:5px;font-size:15px;color:#57534d;transition:translate .4s cubic-bezier(.2,.7,.2,1)}
+.sk-icons{display:flex;gap:10px}
+.sk-icons img{object-fit:contain;filter:grayscale(1);opacity:.6;transition:filter .4s,opacity .4s,translate .4s}
+.skills li:hover small{color:var(--red)}
+.skills li:hover h4,.skills li:hover p{translate:8px 0}
+.skills li:hover img{filter:none;opacity:1;translate:0 -3px}
+.sk-reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i,0) * 90ms)}
+.sk-reveal.in{opacity:1;transform:none}
+@media(max-width:860px){.skills{grid-template-columns:minmax(0,1fr);gap:56px;padding-inline:24px}.sk-intro{position:static}}
+@media(max-width:420px){.skills li{grid-template-columns:24px 1fr auto;gap:12px}.sk-icons{gap:6px}.sk-icons img{width:24px}}

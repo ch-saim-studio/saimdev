@@ -1,0 +1,35 @@
+.contact{--red:#8F211B;overflow:hidden;position:relative;isolation:isolate;display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center;min-height:100svh;padding:120px 7vw 90px;background:#F5F2EB}
+/* Diagonal split */
+.contact::before{content:"";position:absolute;inset:0;z-index:-1;background:#141213;clip-path:polygon(0 0,54% 0,64% 100%,0 100%)}
+.c-side{position:relative}
+.c-side::before{content:"";position:absolute;inset:-60px -40px auto auto;width:420px;height:420px;z-index:-1;background:radial-gradient(#c4513a40,#c4513a00 65%)}
+.c-info{color:#F5F2EB;max-width:36vw}
+.c-label{font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--red)}
+.c-info .c-label{color:#d9705f}
+.contact h2{font:400 clamp(40px,4.8vw,76px)/1 'DM Serif Display',serif;margin:24px 0}
+.contact h2 i{font-style:normal;color:#d9705f}
+.c-lead{line-height:1.8;color:#cfcbc3;max-width:26em}
+.contact dl{display:grid;gap:22px;margin:40px 0 32px}
+.contact dt{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#918c84;margin-bottom:6px}
+.contact dd{font-size:16px;overflow-wrap:anywhere}
+.contact dd a,.c-status a{display:inline}
+.c-info ul{display:flex;gap:12px;list-style:none}
+.c-info li a{width:46px;height:46px;border-radius:50%;border:1px solid #f5f2eb40;align-items:center;justify-content:center;transition:background .3s,transform .3s}
+.c-info li a:hover{background:var(--red);transform:translateY(-3px)}
+.c-info li svg{width:22px;height:22px}
+.contact form{display:grid;gap:22px;padding:clamp(24px,3vw,44px);border-radius:20px;background:#fbf9f4d9;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid #fff;box-shadow:0 40px 80px -40px #0008}
+.contact h3{font:400 clamp(28px,2.6vw,40px) 'DM Serif Display',serif;margin-top:-12px}
+.c-row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.contact label{display:grid;gap:6px;font-size:12px;font-weight:600;color:#57534d;min-width:0}
+.contact input,.contact select,.contact textarea{width:100%;min-width:0;font:400 16px Figtree,sans-serif;color:#0a0a0a;background:transparent;border:0;border-bottom:1px solid #0a0a0a33;border-radius:0;padding:8px 0;transition:border-color .3s}
+.contact input:focus,.contact select:focus,.contact textarea:focus{outline:0;border-color:var(--red);box-shadow:0 1px 0 var(--red)}
+.contact textarea{resize:vertical}
+.contact .c-trap{position:absolute;left:-9999px}
+.contact button{justify-self:start;padding:15px 28px;border:0;border-radius:99px;background:#0a0a0a;color:#F5F2EB;font:600 14px Figtree,sans-serif;cursor:pointer;transition:background .3s,transform .3s}
+.contact button:hover{background:var(--red);transform:translateY(-2px)}
+.contact button:disabled{opacity:.6;cursor:wait}
+.c-status{font-size:14px;min-height:1.4em;margin-top:-10px}
+@media(max-width:860px){.contact{grid-template-columns:minmax(0,1fr);gap:56px;padding:96px 20px 48px;background:#141213}.contact::before{display:none}.c-info{max-width:none}}
+@media(max-width:420px){.c-row{grid-template-columns:1fr}}
+.contact .c-direct{padding:6px 0;border-radius:0;background:none;color:var(--red);text-decoration:underline}
+.contact .c-direct:hover{background:none;transform:none}
