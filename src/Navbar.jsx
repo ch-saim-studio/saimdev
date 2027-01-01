@@ -6,6 +6,13 @@ import Logo from './Logo.jsx'
 export default function Navbar() {
   const [show, setShow] = useState(false)
   const [active, setActive] = useState('home')
+  const [open, setOpen] = useState(false) // phone menu
+  useEffect(() => { if (!show) setOpen(false) }, [show])
+  useEffect(() => {
+    const esc = (e) => e.key === 'Escape' && setOpen(false)
+    addEventListener('keydown', esc)
+    return () => removeEventListener('keydown', esc)
+  }, [])
   const lock = useRef(0) // keeps the bar visible while a clicked link is scrolling
 
   useEffect(() => {
@@ -80,6 +87,7 @@ export default function Navbar() {
 
   const go = (id) => (e) => {
     e.preventDefault()
+    setOpen(false)
     lock.current = Date.now() + 400
     const calm = matchMedia('(prefers-reduced-motion: reduce)').matches
     const top = id === 'home' ? 0 : document.getElementById(id).offsetTop
@@ -103,7 +111,8 @@ export default function Navbar() {
         </svg>
       )}
       <a className="nav-brand" href="#home" onClick={go('home')} aria-label="Saim Dev, back to top"><Logo /><span>Saim Dev</span></a>
-      <div className="nav-links" ref={links}>
+      <button type="button" className="nav-menu" aria-expanded={open} aria-controls="nav-links" onClick={() => setOpen((v) => !v)}>{open ? 'Close' : 'Menu'}</button>
+      <div id="nav-links" className={`nav-links${open ? ' open' : ''}`} ref={links}>
         <span className="nav-pill" style={{ width: pill.width, transform: `translateX(${pill.left}px)` }} />
         {link('home', 'Home')}
         {link('about', 'About')}
@@ -115,3 +124,4 @@ export default function Navbar() {
     </nav>
   )
 }
+
