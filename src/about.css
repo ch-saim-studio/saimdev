@@ -45,3 +45,5 @@
 @keyframes caret{from,to{opacity:1}}
 @media(prefers-reduced-motion:reduce){.ch{opacity:1}.ch::after{display:none}.about-right>p{transition-delay:0s}}
 .about .about-local{font-size:12px;margin:28px 0 8px}.about-right p a{display:inline;color:inherit}
+.about-years{margin-top:22px;display:flex;align-items:center;gap:14px;font-size:15px;line-height:1.5;color:#4a4742;max-width:24em}
+.about-years strong{flex:none;font:400 38px 'DM Serif Display',serif;color:#A63D2A}
