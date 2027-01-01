@@ -36,3 +36,15 @@ a.nav-cta:hover{transform:scale(1.05)}
 @media(max-width:350px){.nav-cta{display:none}}
 .brand .logo{width:clamp(34px,3.4vw,52px);height:auto}
 @media(max-width:600px){.nav-links{gap:0}.nav-links a{padding:9px 4px;font-size:9.5px;letter-spacing:0}.nav-cta{padding:9px 9px;font-size:11px}.nav-brand .logo{height:26px}}
+.nav-menu{display:none}
+@media(max-width:600px){
+.nav{gap:8px;padding:8px}
+.nav-brand{margin-right:auto}.nav-brand span{display:inline}.nav-brand .logo{height:30px}
+.nav-menu{display:block;min-height:40px;padding:0 16px;border-radius:99px;border:1px solid #0a0a0a26;background:#fbf9f4d9;color:#0a0a0a;font:600 13px Figtree,sans-serif}
+.nav-cta{padding:12px 16px;font-size:13px}
+.nav-links{display:none;position:absolute;top:calc(100% + 8px);left:0;right:0;flex-direction:column;padding:8px;border-radius:22px;background:#fbf9f4;box-shadow:0 20px 40px -16px #3a1a1066,0 0 0 1px #0a0a0a14}
+.nav-links.open{display:flex}
+.nav-links a,.nav-links a[href="#home"]{display:block;padding:15px 18px;font-size:13px;letter-spacing:.16em}
+.nav-links a[aria-current]{background:#a63d2a14}
+.nav-pill{display:none}
+}
