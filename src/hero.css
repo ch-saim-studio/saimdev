@@ -55,3 +55,12 @@ h1{font-size:min(12vw,6.5svh)}
 @media(prefers-reduced-motion:reduce){.top,.intro,.bottom{translate:none}}
 /* Hold the entrance animations until the loader lifts. */
 .is-loading *{animation-play-state:paused!important}
+/* Phones held sideways: fit the whole hero on screen. */
+@media(orientation:landscape) and (max-height:520px){
+.hero{min-height:0}
+.intro{top:70px;left:6vw}
+h1{font-size:min(10vw,17svh)}
+.intro p{font-size:14px;margin-top:3svh}
+.stage{height:calc(100% - 40px);width:auto;left:58%}
+.bottom{background:none;padding:0 16px 10px}
+}
