@@ -52,6 +52,7 @@ export default function About() {
           <div className="dot"><Typed text="A Creator." start={1.3} step={0.07} /></div>
         </h2>
         <p className="about-sub">Web Developer &amp; AI Enthusiast</p>
+        <p className="about-years"><strong>2 years</strong> of experience building websites and digital projects</p>
         <span className="about-rule" aria-hidden="true" />
       </div>
 
